@@ -1,1 +1,3 @@
-# streamview-ott-platform-91767
+# Project Repository
+
+This is the initial README file for the project.
